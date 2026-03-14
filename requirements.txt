@@ -1,0 +1,12 @@
+fastapi
+psycopg2-binary
+dotenv
+sqlalchemy
+uvicorn
+pandas
+python-multipart
+openpyxl
+crawl4ai
+google-generativeai
+bcrypt
+PyPDF2

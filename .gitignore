@@ -1,0 +1,10 @@
+.env
+.vscode
+__pycache__
+utils/__pycache__
+routers/__pycache__
+db/__pycache__
+utils/temp.py
+resume_analysis_results
+resume
+linkedin_profiles/__pycache__
